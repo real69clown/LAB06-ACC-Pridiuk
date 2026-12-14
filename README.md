@@ -9,7 +9,7 @@
 Путь на моём компьютере:
 
 ```
-C:\Users\begor\Documents\deepseek-harness\default-workspace\Lab-ACC-Pridiuk\bin\Debug\net10.0
+C:\Users\fiog42\Documents\Lab-ACC-Pridiuk\bin\Debug\net10.0
 ```
 
 После `dotnet build` в ней появились файлы:
